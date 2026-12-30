@@ -53,3 +53,5 @@ This is a runnable foundation, not a finished production product. It has no user
 3. Add vetted tools one at a time with schemas, permission checks, confirmation gates, audit logs, and timeouts.
 4. Add a 3D avatar renderer and drive mouth movement from audio amplitude / model events; true phoneme-level lip sync needs avatar/provider support.
 5. Add tests, structured logs with redaction, and rate limits before deployment.
+
+============================================================
